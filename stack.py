@@ -14,5 +14,11 @@ class Stack:
         self.top=new_node
         print(data, "pushed into stack")
 
+    #pop operation
+        def pop(self):
+            if self.top is None:
+                print("Stack ")
+            else:
+                print("Popped element:", self.top.data)
+                self.top = self.top.next
     
-        
