@@ -56,6 +56,12 @@ class BinarySearchTree:
             root=root.left
         return root.data
 
+    #max value
+    def find_max(self,root):
+        while root.right:
+            root=root.right
+        return root.data
+
 #main()
 
 bst=BinarySearchTree()
@@ -78,3 +84,5 @@ bst.postorder(bst.root)
 print("\nSerach : ",bst.search(bst.root,30))
 
 print("\nMin Value : ",bst.find_min(bst.root))
+
+print("\nMax Value : ",bst.find_max(bst.root))
