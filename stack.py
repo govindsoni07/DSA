@@ -15,10 +15,16 @@ class Stack:
         print(data, "pushed into stack")
 
     #pop operation
-        def pop(self):
-            if self.top is None:
-                print("Stack ")
-            else:
-                print("Popped element:", self.top.data)
-                self.top = self.top.next
-    
+    def pop(self):
+        if self.top is None:
+            print("Stack ")
+        else:
+            print("Popped element:", self.top.data)
+            self.top = self.top.next
+
+    #peek operation
+    def peek(self):
+        if self.top is None:
+            print("Stack is Empty")
+        else:
+            print("Peek element is  : ",self.top.data)
