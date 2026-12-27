@@ -28,3 +28,24 @@ class BinarySearchTree:
             return self.search(root.left,key)
         else:
             return self.search(root.right,key)
+
+    #inorder
+    def inorder(self,root):
+        if root:
+            self.inorder(root.left)
+            print(root.data,end=" ")
+            self.inorder(root.right)
+
+    #preorder
+    def preorder(self,root):
+        if root:
+            print(root.data,end=" ")
+            self.preorder(root.left)
+            self.preorder(root.right)
+
+    #postorder
+    def postorder(self,root):
+        if root:
+            self.postorder(root.left)
+            self.postorder(root.right)
+            print(root.data,end=" ")
