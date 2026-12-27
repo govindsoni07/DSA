@@ -36,4 +36,4 @@ def merge_sort(nums):
 
 nums=[10330,49,1,88,18,10]
 print("Before Sorted : ",nums)
-print("After Sroted : ",merge_sort(nums))
+print("After Sorted : ",merge_sort(nums))
