@@ -28,3 +28,13 @@ class Stack:
             print("Stack is Empty")
         else:
             print("Peek element is  : ",self.top.data)
+
+    #display
+    def display(self):
+        if self.top is None:
+            print("Stack is empty")
+        else:
+            temp=self.top
+            while temp is not None:
+                print(temp.data)
+                temp=temp.next
