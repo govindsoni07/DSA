@@ -50,6 +50,11 @@ class BinarySearchTree:
             self.postorder(root.right)
             print(root.data,end=" ")
 
+    #min value
+    def find_min(self,root):
+        while root.left:
+            root=root.left
+        return root.data
 
 #main()
 
@@ -71,3 +76,5 @@ print("\nPost Order :")
 bst.postorder(bst.root)
 
 print("\nSerach : ",bst.search(bst.root,30))
+
+print("\nMin Value : ",bst.find_min(bst.root))
