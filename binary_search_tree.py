@@ -49,3 +49,25 @@ class BinarySearchTree:
             self.postorder(root.left)
             self.postorder(root.right)
             print(root.data,end=" ")
+
+
+#main()
+
+bst=BinarySearchTree()
+bst.root=bst.insert(bst.root,10)
+bst.root=bst.insert(bst.root,20)
+bst.root=bst.insert(bst.root,30)
+bst.root=bst.insert(bst.root,40)
+bst.root=bst.insert(bst.root,10)
+bst.root=bst.insert(bst.root,50)
+
+print("\nIn Order:")
+bst.inorder(bst.root)
+
+print("\nPre Order :")
+bst.preorder(bst.root)
+
+print("\nPost Order :")
+bst.postorder(bst.root)
+
+print("\nSerach : ",bst.search(bst.root,30))
