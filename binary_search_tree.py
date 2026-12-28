@@ -1,4 +1,3 @@
-
 class Node:
     def __init__(self,data):
         self.data=data
@@ -97,6 +96,18 @@ class BinarySearchTree:
 
         return root
 
+    def count_leaf(self, root):
+        if root is None:
+            return 0
+
+        if root.left is None and root.right is None:
+            return 1
+
+        return self.count_leaf(root.left) + self.count_leaf(root.right)
+
+
+
+
 
 # main
 
@@ -129,3 +140,4 @@ bst.root=bst.delete(bst.root,30)
 
 print("\nAfter Deletion:")
 bst.inorder(bst.root)
+print("\nCount Leaf Node : ",bst.count_leaf(bst.root))
